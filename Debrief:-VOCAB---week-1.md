@@ -6,9 +6,9 @@ Een design team van de VOCAB heeft onderzoek gedaan naar hoe NT-2 kinderen op di
 
 In dit onderzoek is er gekeken naar hoe kinderen, waarvan Nederlands hun tweede taal is, nu les krijgen. Belangrijke onderdelen van het leerproces staan beschreven in het onderzoek. Het is belangrijk dat bij het ontwikkelen van deze app, het leerproces dat beschreven staat in het onderzoek, gebruikt wordt.
 
-### De opdracht
-
-Deze app bestaat uit meerdere onderdelen. 
+### Wens van de product owner
+#
+Het product moet gaan bestaan uit meerdere onderdelen. 
 
 `De voice app interface`
 
@@ -25,6 +25,9 @@ Door middel van een AI en machine learning plaatjes generen in een bepaalde huis
 `Privacy rapport`
 
 Er moet onderzoek gedaan worden naar op welke manieren er problemen kunnen onstaan qua privacy.
+
+### haalbaarheid
+Het creëren van de woordjes app en het cms-panel, moet voor het einde van het project haalbaar zijn. Alleen het implementeren van een image generator is niet mogelijk. De complexiteit daarvan en de hoeveelheid werk van de andere onderdelen, maakt het maken hiervan in de tijd die we hebben, niet mogelijk. 
 
 ### Het team 
 
