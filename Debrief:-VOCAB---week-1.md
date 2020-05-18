@@ -23,6 +23,7 @@ Er moet een panel voor leraren ontwikkeld worden waarin gecheckt kan worden wat 
 Door middel van een AI en machine learning plaatjes generen in een bepaalde huisstijl, die niet copyrighted zijn.
 
 `Privacy rapport`
+
 Er moet onderzoek gedaan worden naar op welke manieren er problemen kunnen onstaan qua privacy.
 
 ### Het team 
