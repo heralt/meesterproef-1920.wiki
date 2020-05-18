@@ -8,21 +8,22 @@ In dit onderzoek is er gekeken naar hoe kinderen, waarvan Nederlands hun tweede 
 
 ### De opdracht
 
-Voor deze meesterproef gaan we voor de OBA een app bouwen waarmee NT-2 kinderen, kinderen tussen de 6-11 waarvan de moedertaal niet Nederlands is, woorden kunnen oefenen. Deze app bestaat uit meerdere onderdelen. 
-1. De voice app interface:
+Deze app bestaat uit meerdere onderdelen. 
 
-Dit is het deel van de app waarop de studenten inloggen en de woordjes oefenen. Ze krijgen plaatjes te zien en en het woord te horen en moeten dat dan herhalen. De voice interface vangt het woord op en geeft aan of het correct of incorrect is. 
+`De voice app interface`
 
-2. Content management system: 
+Dit is het deel van de app waarop de studenten inloggen en de woordjes oefenen. Ze krijgen plaatjes te zien, het woord te horen en moeten dat dan herhalen. De voice interface vangt het woord op en geeft aan of het correct of incorrect is. 
+
+`Content management system`
 
 Er moet een panel voor leraren ontwikkeld worden waarin gecheckt kan worden wat per student de progressie gecheckt kan worden, waarin woorden lijsten moeten worden gemaakt/aangepast en waarin studenten accounts gemaakt kunnen worden.
 
-3. image generator 
+`image generator`
 
 Door middel van een AI en machine learning plaatjes generen in een bepaalde huisstijl, die niet copyrighted zijn.
 
-`"waar met AI en machine learning automatisch plaatjes
-worden gemaakt met een bepaalde stijl."`
+4. Privacy
+Er moet onderzoek gedaan worden naar op welke manieren er problemen kunnen onstaan qua privacy.
 
 ### Het team 
 
