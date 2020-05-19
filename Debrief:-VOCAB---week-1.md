@@ -4,7 +4,7 @@ Een design team van de VOCAB heeft onderzoek gedaan naar hoe NT-2 kinderen op di
 
 In dit onderzoek is er gekeken naar hoe kinderen, waarvan Nederlands hun tweede taal is, nu les krijgen. Belangrijke onderdelen van het leerproces staan beschreven in het onderzoek. Het is belangrijk dat bij het ontwikkelen van deze app, het leerproces dat beschreven staat in het onderzoek, gebruikt wordt.
 
-### Wens van de product owner
+### Het product
 
 Het product moet gaan bestaan uit meerdere onderdelen. 
 
