@@ -1,9 +1,10 @@
 ### Week 1 - Kennismaken/product scope uitzoeken 
 #
-Dit was een korte week. We hadden ons kennismakingsgesprek op Woensdag.
+Dit was een korte week, want team vocab had hun kennismaking op woensdag. 
 ### Woensdag
 
-Deze week hebben we kennisgemaakt met de opdrachtgever. Tijdens het gesprek heeft de Yuri **(Vocab opdrachtgever)** ons uitgelegd wat het project inhoud, hoe het Vocab team gestructureerd is en de manier van werken die van ons de aankomende weken verwacht wordt. Na deze uitleg vertelde Yuri ons uit welke delen het product bestaat en hoe het zou moeten werken. Wij kregen hierna de opdracht om na te denken over welke delen van de opdracht wij konden maken tijdens het project, hierdoor moet het zijn duidelijk wat er aan het einde van het project gemaakt zou moeten zijn.
+Deze week hebben we kennisgemaakt met de opdrachtgever. Tijdens het gesprek heeft de Yuri **(Vocab opdrachtgever)** ons uitgelegd wat het project inhoud, hoe het Vocab team gestructureerd is en de manier van werken die van ons de aankomende weken verwacht wordt. Na deze uitleg vertelde Yuri ons uit welke delen het product bestaat en hoe het zou moeten werken. Het product moet bestaan uit een google assistant app en een CMS waarin woordenlijsten gemaakt worden en student progressie te zien is.<br>
+Wij kregen hierna de opdracht om na te denken over welke delen van de opdracht wij konden maken tijdens het project, hierdoor moet het zijn duidelijk wat er aan het einde van het project gemaakt zou moeten zijn.
 
 Na het gesprek met Yuri, hebben Tabish en ik gekeken naar wat Yuri wilde hebben en wat wij sowieso konden maken tijdens het project. Daarna hebben we opgeschreven wat wij gaan maken.
 
@@ -40,7 +41,11 @@ Vrijdag hadden we de oplevering. Tijdens deze oplevering lieten we meerdere ding
 
 ### Week 4
 # 
-in week hebben we gekeken naar het refactoren van 
+in week hebben we gekeken naar het refactoren van woordenlijst database code en van de google assistant logica. De dialogflow code stond eerst allemaal in een intent. Dit betekent dat het ophalen van data uit de database en wat gezegd moest worden, allemaal in een intent functie gebeurde. Dit had ik deze week opgesplitst. Daarvoor had ik twee .js files gemaakt, een voor de logica/verzamelen van data en een tweede file voor het terugsturen van de verzamelde data naar de gebruiker.
+
+Ik had voorheen veel gewerkt aan de voice app, maar deze week had ik de overstap gemaakt naar het CMS. In het cms kon je nu alleen nog woorden lijsten maken een woorden met plaatjes toevoegen, maar het was ook de bedoeling dat er klassen gemaakt konden worden en dat je per klas de progressie van een student kon zien. Hier ben ik deze week aan begonnen. <br>
+Deze week was het voormij vooral de bedoeling om de schermen te hebben die nodig zijn voor klassenlijst gedeelte van het CMS. De schermen die er dus moesten komen waren: klassen een lijst met de verschillende klassen, leerlingen lijst en leerling een pagina met de stand van zaken van een leerling. De schermen wilde ik alvast hebben maar de logica hoefde er nog niet te zijn. 
 
 ### Week 5:
 #
+Tabish en ik hadden afgesproken dat we de laatste week geen functionaliteiten meer zouden toevoegen, de laatste week zouden we alleen gebruiken om alles wat we hadden af te maken. Ik was vorige week begonnen met het toevoegen van de klassen schermen, alleen werkte nog niet alles dus deze week heb ik het afgemaakt. Tijdens het refactoren van de dialogflow code kwam ik er ook achter dat als het laatste woord geweest was de app crashte, dus ik moest er ook achterkomen waarom dat was.
