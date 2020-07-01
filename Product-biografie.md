@@ -1,6 +1,12 @@
+# Project VOCAB
+
+Tijdens dit project hadden Tabish en ik elke maandag een gesprek met Vasilis over hoe het in het project ging, hoe de samenwerking tussen Tabish en ik was en hoe persoonlijk met ons ging. Het ging heel erg goed met ons en met ons project, dus deze gesprekken waren heel kort.<br><br>
+Daarnaast hielden wij ook een standup elke dag om elf uur om te praten over onze progressie en wat er per dag voor ons op de planning stond. We bespraken ook of er bepaalde dingen niet lukte en als dat zo was, gingen we er samen voor zitten om het probleem op te lossen.  
+
 ### Week 1 - Kennismaken/product scope uitzoeken 
 #
-Dit was een korte week, want team vocab had hun kennismaking op woensdag. 
+De eerste project week bestond uit twee dagen, want ons kennismakingsgesprek hadden we op woensdag. Deze twee dagen bestonden uit kennismaken met de product owner, kijken hoe het project in elkaar zat en duidelijk maken wat we dit project zouden gaan maken. 
+
 ### Woensdag
 
 Deze week hebben we kennisgemaakt met de opdrachtgever. Tijdens het gesprek heeft de Yuri **(Vocab opdrachtgever)** ons uitgelegd wat het project inhoud, hoe het Vocab team gestructureerd is en de manier van werken die van ons de aankomende weken verwacht wordt. Na deze uitleg vertelde Yuri ons uit welke delen het product bestaat en hoe het zou moeten werken. Het product moet bestaan uit een google assistant app en een CMS waarin woordenlijsten gemaakt worden en student progressie te zien is.<br>
@@ -10,13 +16,12 @@ Na het gesprek met Yuri, hebben Tabish en ik gekeken naar wat Yuri wilde hebben 
 
 ### Donderdag
 
-Vandaag hadden we weer een kort gesprek met Yuri, in dit gesprek vertelde wij wat we de aankomende weken gaan maken. Na het gepitched te hebben, was Yuri tevreden, dus konden we beginnen aan het product. We hadden verder ook met Yuri besloten dat , omdat we geen hele week hadden, we voor volgende week maandag iets kleins zouden maken en het zouden laten zien. 
+Vandaag hadden we weer een kort gesprek met Yuri, in dit gesprek vertelde wij wat we de aankomende weken gaan maken. Na het gepitched te hebben, was Yuri tevreden, dus konden we beginnen aan het product. We hadden verder ook met Yuri besloten dat, omdat we geen hele week hadden, we voor volgende week maandag iets kleins zouden maken en het zouden laten zien. 
 
-Tabish en ik hebben samen gekeken naar uit welke onderdelen het product moet bestaan en dit hebben we weer onderverdeeld in hapklare opdrachten. We zijn daarna meteen begonnen met code schrijven, om de oplevering van maandag te halen.  
+Tabish en ik hebben samen gekeken naar uit welke onderdelen het product moet bestaan en dit hebben we weer onderverdeeld in hapklare opdrachten. We zijn daarna meteen begonnen met code schrijven, om de oplevering van maandag te halen. Tabish begon met de CMS en ik begon met de voice app. 
 
 ### Week 2
 # 
-Deze week hadden Tabish en ik op maandag een kort gesprek met Vasilis over hoe het ging in het project en hoe het persoonlijk met ons ging. Alles ging goed, dus de gesprekken waren heel kort. 
 
 We hadden onze eerste sprint oplevering, het was heel kort want we hadden maar twee dagen om iets te maken. In deze twee dagen moesten we leren werken met de google technologieen: Dialoflow, actions on google, firebase en google interactive canvas. Tijdens het opleveren lieten iets heel simpels zien. Een site waarmee je woordjes een voor een in een database kon stoppen en een google voice app waarin je het eerste woord in de database te horen en te zien kon krijgen. 
 Yuri was hier erg positief over, hij vond het leuk dat hij al na twee dagen iets te zien kreeg. Na dat we hadden laten zien wat we hadden we meteen gesproken over wat er aankomende vrijdag opgevelerd zou worden. 
@@ -26,8 +31,7 @@ Na de oplevering op maandag hadden Tabish een korte standup waarin we vertelde w
 Vrijdag hadden we onze twee oplevering, voor deze oplevering hadden we ons prototype verder uitgewerkt. We hebben zijn begonnen met het toepassen van het cms design dat we hebben gekregen van het vocab design team. Meerdere woorden kunnen nu een voor een toegevoegd worden aan het database. En de voice app kon nu meerdere woorden een voor een laten zien en uitspreken. 
 
 ### Week 3:
-# 
-In week 3 hadden we op maandag een gesprek met Vasilis, maar omdat alles in het project en in de samenwerking goed ging was het een kort gesprek. 
+#
 
 Het doel van deze week was ervoor zorgen dat er plaatjes in de database opgeslagen konden worden, deze plaatjes dan in de app te zien krijgen, meerdere woordenlijsten kunnen maken en hele lijsten kunnen oploaden. Verder moest ook het developen van de dialogflow app verbeterd worden. 
 
