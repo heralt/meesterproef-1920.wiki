@@ -29,7 +29,7 @@ Yuri was hier erg positief over, hij vond het leuk dat hij al na twee dagen iets
 
 Vrijdag hadden we onze twee oplevering, voor deze oplevering hadden we ons prototype verder uitgewerkt. We zijn begonnen met het toepassen van het cms design dat we hebben gekregen van het vocab design team. Meerdere woorden kunnen nu een voor een toegevoegd worden aan het database. En de voice app liet woordjes zien en een gebruiker kon deze oefenen door deze woorden uit te spreken. Als het woord goed was, kreeg je het volgende woord te zien. 
 
-### Week 3:
+### Week 3
 #
 
 Het doel van deze week was ervoor zorgen dat er plaatjes in de database opgeslagen konden worden, deze plaatjes dan in de app te zien krijgen, meerdere woordenlijsten kunnen maken en hele lijsten kunnen oploaden. Verder moest ook het developen van de dialogflow app verbeterd worden. 
@@ -49,6 +49,6 @@ in week hebben we gekeken naar het refactoren van woordenlijst database code en 
 Ik had voorheen veel gewerkt aan de voice app, maar deze week had ik de overstap gemaakt naar het CMS. In het cms kon je nu alleen nog woorden lijsten maken een woorden met plaatjes toevoegen, maar het was ook de bedoeling dat er klassen gemaakt konden worden en dat je per klas de progressie van een student kon zien. Hier ben ik deze week aan begonnen. <br>
 Deze week was het voormij vooral de bedoeling om de schermen te hebben die nodig zijn voor klassenlijst gedeelte van het CMS. De schermen die er dus moesten komen waren: klassen een lijst met de verschillende klassen, leerlingen lijst en leerling een pagina met de stand van zaken van een leerling. De schermen wilde ik alvast hebben maar de logica hoefde er nog niet te zijn. 
 
-### Week 5:
+### Week 5
 #
 Tabish en ik hadden afgesproken dat we de laatste week geen functionaliteiten meer zouden toevoegen, de laatste week zouden we alleen gebruiken om alles wat we hadden af te maken. Ik was vorige week begonnen met het toevoegen van de klassen schermen, alleen werkte nog niet alles dus deze week heb ik het afgemaakt. Tijdens het refactoren van de dialogflow code kwam ik er ook achter dat als het laatste woord geweest was de app crashte, dus ik moest er ook achterkomen waarom dat was.
