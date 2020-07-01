@@ -66,7 +66,8 @@ exports.woorden = (conv, {gesprokenWoord}) => {
 * dialogflow-app.js
 * deze file stuurt de verzamelde data terug naar de gebruiker.
 */ 
-return intent.woorden(conv,{gesprokenWoord}).then(result => {
+app.intent('Woordjes', (conv, {gesprokenWoord}) => {
+    return intent.woorden(conv,{gesprokenWoord}).then(result => {
         conv.ask(result.woord);
         conv.ask(new HtmlResponse({
             data: {
@@ -76,6 +77,7 @@ return intent.woorden(conv,{gesprokenWoord}).then(result => {
             }
         }));
     });
+});
 ```
 
 Ik had voorheen veel gewerkt aan de voice app, maar deze week had ik de overstap gemaakt naar het CMS. In het cms kon je nu alleen nog woorden lijsten maken een woorden met plaatjes toevoegen, maar het was ook de bedoeling dat er klassen gemaakt konden worden en dat je per klas de progressie van een student kon zien. Hier ben ik deze week aan begonnen. <br><br>
