@@ -32,7 +32,7 @@ In de voice app, wordt voor het opslaan van de woorden waar de gebruiker moeite 
 
 # Progressive web app
 
-**Je snapt het verschil tussen client side en server side renderen en kan server side rendering toepassen voor het tonen van data uit een API**
+**Je snapt het verschil tussen client side en server side renderen en kan server side rendering toepassen voor het tonen van data uit een API**<br>
 Ons product bestaat vooral uit server-side code, maar ook een klein deel client-side. Het CMS wordt met express server-side gerendered, dus als iemand zijn js uit zou zetten, blijft alles nog goed werken. De voice app stem logica draait op de server, maar het scherm met woordjes dat de gebruiker ziet wordt gerendered in het Google assistant scherm (browser).
 
 # Browser tech
